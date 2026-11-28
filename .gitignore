@@ -1,0 +1,20 @@
+# Dependencies and build output
+node_modules
+dist
+
+# Secrets: API keys in env files
+.env
+.env.*
+
+# Everything the game writes while you play: your worlds, saves and settings
+worlds/
+saves/
+void.settings.json
+
+# Headset mode: this machine's certificate, private key and paired devices
+.void-vr
+
+# The downloaded speech model
+tools
+
+.DS_Store

@@ -1,0 +1,28 @@
+{
+  "name": "slopbox",
+  "description": "A first-person sandbox that starts as an empty white void: tell the AI what you want and it writes it into the running game.",
+  "private": true,
+  "version": "0.1.0-beta",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "vr": "VOID_VR=1 vite",
+    "vr:setup": "sh scripts/vr-setup.sh"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.332",
+    "@anthropic-ai/sdk": "^1.14.0",
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "three": "^0.187.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/three": "^0.187.0",
+    "iwer": "^2.8.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  }
+}
